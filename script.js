@@ -42,7 +42,7 @@ function getDday(targetDate) {
 }
 
 //
-document.getElementById('results').textContent = getDday('2026-12-08'); 
+document.getElementById('results').textContent = getDday('2027-01-06'); 
 
 function alertmenu(menu){
     alert(`오늘의 급식은 ${menu}`)
